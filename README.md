@@ -1,8 +1,8 @@
 # Hi, I’m Aman Tiwari 👋
 
-## Career Objective
-Recent BCA graduate with hands-on experience in Python, SQL, and data analysis.  
-Seeking opportunities to apply technical skills and build real-world software solutions.
+### Career Objective
+
+To pursue a rewarding career in the IT field where I can apply my technical knowledge and programming skills. As an MCA student and BCA graduate, I aim to improve my skills in Python, SQL, and software development, gain practical industry experience, and contribute to organizational growth through continuous learning and dedication.
 
 ---
 
@@ -13,6 +13,7 @@ Seeking opportunities to apply technical skills and build real-world software so
 - SQL  
 - HTML  
 - CSS  
+- C
 
 ### Frameworks & Libraries
 - Django  
